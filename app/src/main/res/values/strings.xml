@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sagen AI Video</string>
+    <string name="brand_title">SAGEN AI VIDEO</string>
+    <string name="brand_subtitle">OPEN-SOURCE STUDIO</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_creations">Creations</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Backend Status -->
+    <string name="status_checking">Checking backend…</string>
+    <string name="status_connected">Engine Ready</string>
+    <string name="status_connected_no_model">Backend Online • Model Not Loaded</string>
+    <string name="status_offline">Backend Offline</string>
+    <string name="status_retry_connection">Test Connection</string>
+
+    <!-- Create Studio -->
+    <string name="section_create_video">Create Video</string>
+    <string name="mode_text_to_video">Text to Video</string>
+    <string name="mode_image_to_video">Image to Video</string>
+    <string name="prompt_label">Describe your scene</string>
+    <string name="prompt_placeholder">e.g. An astronaut walking through a bioluminescent alien rainforest at twilight, slow tracking shot…</string>
+    <string name="prompt_suggestions_title">Prompt Ideas</string>
+    <string name="upload_image_title">Upload Source Frame</string>
+    <string name="upload_image_subtitle">Select a photo from your device to animate</string>
+    <string name="change_image">Change Image</string>
+    <string name="remove_image">Remove</string>
+    <string name="style_section_title">AI Video Style</string>
+    <string name="duration_section_title">Duration</string>
+    <string name="resolution_section_title">Resolution</string>
+    <string name="generate_video_cta">Generate Video</string>
+    <string name="generating_video_cta">Generating…</string>
+
+    <!-- Progress / Active Job -->
+    <string name="active_job_title">Generation Pipeline</string>
+    <string name="job_retry">Retry</string>
+    <string name="job_dismiss">Dismiss</string>
+    <string name="job_view_video">Watch Video</string>
+
+    <!-- Creations & History -->
+    <string name="section_my_creations">My Creations</string>
+    <string name="see_all">See All</string>
+    <string name="empty_creations_title">No Videos Generated Yet</string>
+    <string name="empty_creations_body">Connect your open-source FastAPI backend and craft your first Text-to-Video or Image-to-Video clip above.</string>
+    <string name="empty_history_title">Generation History Empty</string>
+    <string name="empty_history_body">Every queued, completed, or failed generation job will be logged here with its parameters and status.</string>
+    <string name="action_download">Download</string>
+    <string name="action_downloaded">Saved to Gallery</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_reuse_prompt">Reuse Prompt</string>
+    <string name="action_play">Play Video</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Studio Settings</string>
+    <string name="settings_backend_section">FastAPI Backend Server</string>
+    <string name="settings_backend_url_label">Backend Base URL</string>
+    <string name="settings_backend_url_hint">http://10.0.2.2:8000</string>
+    <string name="settings_backend_help">Use http://10.0.2.2:8000 for Android Emulator or your PC LAN IP (e.g. http://192.168.1.50:8000) on a physical device.</string>
+    <string name="settings_defaults_section">Default Render Preferences</string>
+    <string name="settings_auto_download">Auto-save completed videos locally</string>
+    <string name="settings_storage_section">Local Storage &amp; History</string>
+    <string name="settings_clear_history">Clear Failed Jobs</string>
+    <string name="settings_save_url">Save &amp; Check Health</string>
+    <string name="settings_engine_info">Connected Model &amp; Capabilities</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_app_logo">Sagen AI Video Logo</string>
+    <string name="cd_selected_image">Selected image for animation</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause video</string>
+    <string name="cd_replay">Replay video</string>
+    <string name="cd_refresh_health">Refresh backend health status</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Sagen AI Video",
+  "description": "AI video generation studio for Android powered by self-hosted open-source video diffusion models, FFmpeg multi-clip merging, and a modular FastAPI backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

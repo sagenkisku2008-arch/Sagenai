@@ -1,0 +1,22 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-multipart==0.0.20
+aiofiles==24.1.0
+pillow==11.1.0
+numpy==1.26.4
+imageio==2.36.1
+imageio-ffmpeg==0.5.1
+
+# Open-Source AI Video Generation Stack (Hugging Face Diffusers + PyTorch)
+# For NVIDIA CUDA GPUs, install the matching CUDA wheel of PyTorch first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+torch>=2.4.0
+diffusers>=0.32.2
+transformers>=4.47.1
+accelerate>=1.2.1
+safetensors>=0.4.5
+sentencepiece>=0.2.0
+protobuf>=5.29.1
+ftfy>=6.3.1
